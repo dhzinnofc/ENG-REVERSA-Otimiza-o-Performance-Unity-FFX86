@@ -1,5 +1,5 @@
 # ANÁLISE COMPLETA DE GRÁFICOS - LIBUNITY.C
-## Painel de Otimização para Melhor Performance (FPS)
+## Otimização e Performance (FPS)
 link: https://www.mediafire.com/file/qfydn1fqovtgctd/libunity.c/file
 
 ---
